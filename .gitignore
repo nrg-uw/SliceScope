@@ -169,5 +169,4 @@ topo.pdf
 plots/
 data/
 logs/
-*.png
 *.csv

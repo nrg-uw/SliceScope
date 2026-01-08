@@ -16,10 +16,10 @@ The repository is organized as follows:
 │   ├── config.py       # Workload, topology, and SLA configuration
 │   └── ...
 │
-├── p4/                # Tofino source code
-│   ├── p4src/          # P4 source (telemetry primitives, INT)
-│   ├── controller/     # Runtime control logic (BF Runtime wrapper)
-│   └── collector/      # Telemetry collector
+├── p4/                   # Tofino source code
+│   ├── p4src/               # P4 source (telemetry primitives, INT)
+│   ├── bfrt_controller/     # Runtime control logic (BF Runtime wrapper)
+│   └── collector/           # Telemetry collector
 │
 ├── example.sh          # Minimal end-to-end simulator example
 │── run.sh              # SliceScope simulator with small demo workload
